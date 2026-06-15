@@ -1,0 +1,10 @@
+{
+    "executionEnvironments": [
+        {
+            "root": "."
+        }
+    ],
+    "extraPaths": [
+        "C:\\Users\\abhin\\AppData\\Roaming\\Python\\Python311\\site-packages"
+    ]
+}

@@ -1,0 +1,53 @@
+# Claude
+.claude/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+server.log
+
+# IDE
+.vscode/
+.idea/
+
+# Generated Data
+AI Agent/data/
+pdf_index.json
+pdf_json.json
+parliament_records.json
+
+# Uploads
+uploads/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Project dumps
+ProjectTranscript.md
+project_dump.md
+
+# Debug files
+Temp.txt
+attempts.txt
+
+# Transcript generator
+generate_transcript.py
+
+# Archives
+archive/
+AI Agent/archive/
